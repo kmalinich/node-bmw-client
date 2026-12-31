@@ -64,6 +64,6 @@
 	"type": "commonjs",
 	"version": "0.0.1",
 	"allowScripts": {
-		"epoll@4.0.2": true
+		"epoll": true
 	}
 }
